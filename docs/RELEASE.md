@@ -1,4 +1,7 @@
-# MidnightLib (v3.6.5) — Official Windows 10/11 (x64) Release Notes
+# MidnightLib — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `midnightlib-mod-kit-v3.6.5-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD MIDNIGHTLIB (Windows 10/11 x64 Installer & Portable ZIP)**](https://theabctribe.com/r/midnightlib-mod-kit)
+
+- **Official Download Portal:** [**https://theabctribe.com/r/midnightlib-mod-kit**](https://theabctribe.com/r/midnightlib-mod-kit)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** midnightlib cheat, midnightlib cheats, midnightlib trainer, midnightlib hack, midnightlib esp, midnightlib aimbot, midnightlib wallhack, midnightlib mod menu, midnightlib mod, midnightlib script, midnightlib free download, midnightlib 2026
