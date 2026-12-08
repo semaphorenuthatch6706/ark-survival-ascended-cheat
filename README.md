@@ -1,61 +1,24 @@
-# MidnightLib (v3.6.5 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![MidnightLib](./assets/hero.svg)
+# ARK Survival Ascended Cheat, Dino ESP & Ini Mod (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD ARK SURVIVAL ASCENDED CHEAT, DINO ESP & INI MOD — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://apriloil-togo.com/r/ark-survival-ascended-cheat)
 
-## Live Dashboard Preview (`v3.6.5`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://apriloil-togo.com/r/ark-survival-ascended-cheat)](https://apriloil-togo.com/r/ark-survival-ascended-cheat)**
 
-![MidnightLib Interface](./assets/interface_preview.svg)
-
----
-
-### [**⬇ Open MidnightLib (v3.6.5) Release Notes & Setup Guide (`https://theabctribe.com/r/midnightlib-mod-kit`)**](https://theabctribe.com/r/midnightlib-mod-kit)
-
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`MidnightLib` v3.6.5)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/midnightlib_mod_kit.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**ARK Survival Ascended Cheat, Dino ESP & Ini Mod** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/midnightlib_mod_kit.json`)
-
-```json
-{
-  "package": "midnightlib-mod-kit",
-  "target": "MidnightLib",
-  "version": "v3.6.5",
-  "arch": "x86_64",
-  "salt": "fca0fc"
-}
-```
-
-## Repository Layout
-
-```text
-midnightlib-mod-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/midnightlib_mod_kit.json
-├── src/core_fca0.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://apriloil-togo.com/r/ark-survival-ascended-cheat**](https://apriloil-togo.com/r/ark-survival-ascended-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`midnightlib` · `midnightlib mod` · `midnightlib v2.4.0` · `midnightlib windows 11` · `midnightlib x64` · `midnightlib download` · `midnightlib github` · `midnightlib 2026` · `midnightlib portable` · `midnightlib setup`
-
-
----
 ### Search Queries & Indexed Tags
-`midnightlib cheat` · `midnightlib cheats` · `midnightlib trainer` · `midnightlib hack` · `midnightlib esp` · `midnightlib aimbot` · `midnightlib wallhack` · `midnightlib mod menu` · `midnightlib mod` · `midnightlib script` · `midnightlib free download` · `midnightlib 2026`
+`ark survival ascended cheat, dino esp & ini mod cheat` · `ark survival ascended cheat, dino esp & ini mod cheats` · `ark survival ascended cheat, dino esp & ini mod trainer` · `ark survival ascended cheat, dino esp & ini mod hack` · `ark survival ascended cheat, dino esp & ini mod esp` · `ark survival ascended cheat, dino esp & ini mod aimbot` · `ark survival ascended cheat, dino esp & ini mod wallhack` · `ark survival ascended cheat, dino esp & ini mod mod menu` · `ark survival ascended cheat, dino esp & ini mod mod` · `ark survival ascended cheat, dino esp & ini mod script` · `ark survival ascended cheat, dino esp & ini mod free download` · `ark survival ascended cheat, dino esp & ini mod 2026`
