@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open MidnightLib (v3.6.5) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open MidnightLib (v3.6.5) Release Notes & Setup Guide (`https://theabctribe.com/r/midnightlib-mod-kit`)**](https://theabctribe.com/r/midnightlib-mod-kit)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -54,3 +54,8 @@ midnightlib-mod-kit/
 ## Indexed Queries & Topics
 
 `midnightlib` · `midnightlib mod` · `midnightlib v2.4.0` · `midnightlib windows 11` · `midnightlib x64` · `midnightlib download` · `midnightlib github` · `midnightlib 2026` · `midnightlib portable` · `midnightlib setup`
+
+
+---
+### Search Queries & Indexed Tags
+`midnightlib cheat` · `midnightlib cheats` · `midnightlib trainer` · `midnightlib hack` · `midnightlib esp` · `midnightlib aimbot` · `midnightlib wallhack` · `midnightlib mod menu` · `midnightlib mod` · `midnightlib script` · `midnightlib free download` · `midnightlib 2026`
